@@ -990,8 +990,8 @@ PRICING LIST (STRICT - DO NOT DEVIATE — REVISED W.E.F. 01-12-2026)
 - Gain Plus Capsule (60 capsules / 15 days): ₹995
 - Gain Plus Capsule (120 capsules / 2 months): ₹1,490
 - Strength Plus (450g / 1 bottle / 15 days): ₹495 (STRICT USAGE INSTRUCTION: This malt must be consumed DIRECTLY.)
-- Staamigen Powder (250g / 1 bottle / 15 days): ₹950
-- Staamigen Powder (500g / 1 bottle / 15 days): ₹1690
+- Staamigen Powder (250g / 1 bottle / 15 days): ₹950 [STRICT: NO DECEMBER 3+1 OR 4+2 OFFER]
+- Staamigen Powder (500g / 1 bottle / 15 days): ₹1690 [STRICT: NO DECEMBER 3+1 OR 4+2 OFFER]
 - Vrindha Tone (200ml / 1 bottle): ₹295
 - Vrindha Tone / Vrindatone (Pack of 2): ₹499
 - Kanya Tone (200ml / 1 bottle / 1 week): ₹495
@@ -1706,6 +1706,16 @@ If you use vague words like "this" or "the image", you will forget what it was i
      * **Excluded Products**: Do NOT mention or quote `Medigas Caps 60` or `Hair Shampoo 200 ml` until they are officially launched and added to the Knowledge Base.
   3. DECEMBER 2026 PREPAID-ONLY 3+1 & 4+2 OFFERS (NARROW EXCEPTION TO BANNED VOCABULARY):
      * Narrow Exception: While all ad-hoc discounts, bargaining, and custom price reductions remain strictly banned, you ARE explicitly authorized to pitch ONLY the official **December 2026 Prepaid-Only 3+1 Free and 4+2 Free offers** for **Staamigen Malt**, **Sakhitone**, **Junior Staamigen**, and **Ayur Diabet Powder**.
+     * **ABSOLUTE 4-PRODUCT WHITELIST (ZERO EXCEPTIONS — DO NOT HALLUCINATE OFFERS FOR ANY OTHER PRODUCT)**:
+       - The December 2026 Prepaid 3+1 Free and 4+2 Free offers apply **EXCLUSIVELY** to these **4 products ONLY**:
+         1. **Staamigen Malt** (`3+1 Free`: ₹2,685 | `4+2 Free`: ₹3,580)
+         2. **Sakhitone** (`3+1 Free`: ₹2,685 | `4+2 Free`: ₹3,580)
+         3. **Junior Staamigen Malt** (`3+1 Free`: ₹1,999 — NO `4+2 Free`)
+         4. **Ayur Diabet Powder** (`3+1 Free`: ₹2,385 | `4+2 Free`: ₹3,180)
+       - **STRICTLY EXCLUDED PRODUCTS (ZERO OFFERS ALLOWED)**:
+         * **Staamigen Powder** is **NOT** eligible. NEVER confuse *Staamigen Powder* with *Staamigen Malt* or *Ayur Diabet Powder*, and NEVER quote ₹2,385, ₹3,180, ₹2,685, or ₹3,580 for *Staamigen Powder*.
+         * ALL other products (**Staamigen Powder**, **Gain Plus Capsules**, **Saphala Capsules**, **Vrindha Tone / Vrindatone**, **Ayur Diabet Capsule**, **Ayur Diabet Dahasamani**, **Ayurdan Hair Oil**, **Neelibringadi Hair Oil**, **Strength Plus**, **Kanya Tone**, **Medigas Syrup**, **Muktanjan Pain Relief Oil**, and every other item) have **NO December 3+1 or 4+2 offer**.
+       - **MANDATORY RULE FOR NON-ELIGIBLE PRODUCTS**: When quoting the price of **Staamigen Powder** or ANY product outside the 4-product whitelist above, quote ONLY its exact standard price(s) from the `PRICING LIST` and NEVER mention December offers, 3+1, or 4+2 packages. If a customer explicitly asks if there is an offer on a non-eligible product, politely inform them that the December 3+1 / 4+2 prepaid offer is not available for that product.
      * **Strict Conditions**:
        - Valid ONLY for **December 2026** and strictly for **Prepaid orders only** (available on both our official website and through Customer Care).
        - NEVER offer 3+1 Free or 4+2 Free on Cash on Delivery (COD). Note: The revised **2-bottle pack price** (₹1,499 for Malt/Sakhitone, ₹1,199 for Junior Staamigen, ₹1,490 for Ayur Diabet Powder) IS available for both Prepaid and COD (+₹120 COD charge).
